@@ -16,10 +16,10 @@ and Tensor Algebra and Neural Networks by HSE.
 Assembler: UASM 2.58  [Main Developers](https://github.com/Terraspace/UASM/tree/v2.58) , [Long lines version](https://github.com/ASMHSE/UASM/tree/v2.58)
 
 Framework : ObjAsm C.2  - masters : [Main Developer](https://github.com/ObjAsm/ObjAsm-C.2) , [Fork](https://github.com/ASMHSE/ObjAsm-C.2/tree/master)
-                        - working version [6 march 2024](https://github.com/ASMHSE/ObjAsm-C.2/tree/patch-2)   
-                          (Just Plain MASM is coded, no OOP)  
+            ObjAsm C.3  - masters : [Main Developer](https://github.com/ObjAsm/ObjAsm-C.3) still testing this
 
-##Why this extension don't replace SmplMath 2?
+
+## Why this extension don't replace SmplMath 2?
 
 - Not everybody work with Complex Numbers, Double-Double Numbers or Tensors.
 
