@@ -1,12 +1,13 @@
 # TnsrMath  (SmplMath 3.0)
 
 Macros-system for MASM and jWasm, allowing to use mathematic expression as known from high level programming language like c/c++,... for Integer, Single, Double, Double-Double and Complex Numbers, Tensor Algebra and Tensor Neural Networks...
+
 original work by qWord
    - http://sourceforge.net/projects/smplmath/
    - https://github.com/qwordAtGitHub/SmplMath
+
 with updates, Double-Double and Complex Numbers,
 and Tensor Algebra and Neural Networks by HSE.
-
 
 [![](https://img.shields.io/badge/Assembler-UASM%20v2.58-green.svg?style=flat-square&logo=visual-studio-code&logoColor=white&colorB=1CC887)](http://www.terraspace.co.uk/uasm.html) 
 
@@ -18,7 +19,7 @@ Framework : ObjAsm C.2  - masters : [Main Developer](https://github.com/ObjAsm/O
                         - working version [6 march 2024](https://github.com/ASMHSE/ObjAsm-C.2/tree/patch-2)   
                           (Just Plain MASM is coded, no OOP)  
 
-Why this extension don't replace SmplMath 2?
+##Why this extension don't replace SmplMath 2?
 
 - Not everybody work with Complex Numbers, Double-Double Numbers or Tensors.
 

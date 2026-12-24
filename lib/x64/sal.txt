@@ -1,0 +1,1451 @@
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 6
+rr2\explog\r8_modf.asm: 36 lines, 2 passes, 15 ms, 0 warnings, 0 errors
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%mod1.lo>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%xintpart>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG mod1.lo,0
+FSBE_FNC -- FSLV_X86_FPU_ASSIGN_DEST xintpart,0,8,0,0,0,0,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%xintpart.hi>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%xintpart.lo>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%xintpart>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG xintpart.hi,0
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : hi
+ @IsIntegerType(21)[misc.inc]: Macro called from
+  FSLV_X86_FPU_LOAD_ARG(42)[x86_32_64_fpu.inc]: Macro called from
+   FSBE_PROC(2)[backends.inc]: Macro called from
+    MacroLoop(42): iteration 1: Macro called from
+     ll_fSlv(377)[code_generator.inc]: Macro called from
+      fSlv8(59)[SmplMath.inc]: Macro called from
+       rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : hi
+ @IsIntegerType(24)[misc.inc]: Macro called from
+  FSLV_X86_FPU_LOAD_ARG(42)[x86_32_64_fpu.inc]: Macro called from
+   FSBE_PROC(2)[backends.inc]: Macro called from
+    MacroLoop(42): iteration 1: Macro called from
+     ll_fSlv(377)[code_generator.inc]: Macro called from
+      fSlv8(59)[SmplMath.inc]: Macro called from
+       rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : hi
+ @IsIntegerType(27)[misc.inc]: Macro called from
+  FSLV_X86_FPU_LOAD_ARG(42)[x86_32_64_fpu.inc]: Macro called from
+   FSBE_PROC(2)[backends.inc]: Macro called from
+    MacroLoop(42): iteration 1: Macro called from
+     ll_fSlv(377)[code_generator.inc]: Macro called from
+      fSlv8(59)[SmplMath.inc]: Macro called from
+       rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : hi
+ @IsIntegerType(32)[misc.inc]: Macro called from
+  FSLV_X86_FPU_LOAD_ARG(42)[x86_32_64_fpu.inc]: Macro called from
+   FSBE_PROC(2)[backends.inc]: Macro called from
+    MacroLoop(42): iteration 1: Macro called from
+     ll_fSlv(377)[code_generator.inc]: Macro called from
+      fSlv8(59)[SmplMath.inc]: Macro called from
+       rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2182: Instruction operand must have size
+ FSLV_X86_FPU_LOAD_ARG(45)[x86_32_64_fpu.inc]: Macro called from
+  FSBE_PROC(2)[backends.inc]: Macro called from
+   MacroLoop(42): iteration 1: Macro called from
+    ll_fSlv(377)[code_generator.inc]: Macro called from
+     fSlv8(59)[SmplMath.inc]: Macro called from
+      rr2\explog\rr_calc_exp.asm(41): Main line code
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG xintpart.lo,0
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : lo
+ @IsIntegerType(21)[misc.inc]: Macro called from
+  FSLV_X86_FPU_PREPARE_ARG(41)[x86_32_64_fpu.inc]: Macro called from
+   FSBE_FNC(2)[backends.inc]: Macro called from
+    fslv_load_rarg(14)[code_generator.inc]: Macro called from
+     MacroLoop(190): iteration 2: Macro called from
+      ll_fSlv(377)[code_generator.inc]: Macro called from
+       fSlv8(59)[SmplMath.inc]: Macro called from
+        rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : lo
+ @IsIntegerType(24)[misc.inc]: Macro called from
+  FSLV_X86_FPU_PREPARE_ARG(41)[x86_32_64_fpu.inc]: Macro called from
+   FSBE_FNC(2)[backends.inc]: Macro called from
+    fslv_load_rarg(14)[code_generator.inc]: Macro called from
+     MacroLoop(190): iteration 2: Macro called from
+      ll_fSlv(377)[code_generator.inc]: Macro called from
+       fSlv8(59)[SmplMath.inc]: Macro called from
+        rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : lo
+ @IsIntegerType(27)[misc.inc]: Macro called from
+  FSLV_X86_FPU_PREPARE_ARG(41)[x86_32_64_fpu.inc]: Macro called from
+   FSBE_FNC(2)[backends.inc]: Macro called from
+    fslv_load_rarg(14)[code_generator.inc]: Macro called from
+     MacroLoop(190): iteration 2: Macro called from
+      ll_fSlv(377)[code_generator.inc]: Macro called from
+       fSlv8(59)[SmplMath.inc]: Macro called from
+        rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : lo
+ @IsIntegerType(32)[misc.inc]: Macro called from
+  FSLV_X86_FPU_PREPARE_ARG(41)[x86_32_64_fpu.inc]: Macro called from
+   FSBE_FNC(2)[backends.inc]: Macro called from
+    fslv_load_rarg(14)[code_generator.inc]: Macro called from
+     MacroLoop(190): iteration 2: Macro called from
+      ll_fSlv(377)[code_generator.inc]: Macro called from
+       fSlv8(59)[SmplMath.inc]: Macro called from
+        rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : lo
+ @IsRealType(18)[misc.inc]: Macro called from
+  FSLV_X86_FPU_PREPARE_ARG(41)[x86_32_64_fpu.inc]: Macro called from
+   FSBE_FNC(2)[backends.inc]: Macro called from
+    fslv_load_rarg(14)[code_generator.inc]: Macro called from
+     MacroLoop(190): iteration 2: Macro called from
+      ll_fSlv(377)[code_generator.inc]: Macro called from
+       fSlv8(59)[SmplMath.inc]: Macro called from
+        rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : lo
+ @IsRealType(21)[misc.inc]: Macro called from
+  FSLV_X86_FPU_PREPARE_ARG(41)[x86_32_64_fpu.inc]: Macro called from
+   FSBE_FNC(2)[backends.inc]: Macro called from
+    fslv_load_rarg(14)[code_generator.inc]: Macro called from
+     MacroLoop(190): iteration 2: Macro called from
+      ll_fSlv(377)[code_generator.inc]: Macro called from
+       fSlv8(59)[SmplMath.inc]: Macro called from
+        rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : lo
+ @IsRealType(24)[misc.inc]: Macro called from
+  FSLV_X86_FPU_PREPARE_ARG(41)[x86_32_64_fpu.inc]: Macro called from
+   FSBE_FNC(2)[backends.inc]: Macro called from
+    fslv_load_rarg(14)[code_generator.inc]: Macro called from
+     MacroLoop(190): iteration 2: Macro called from
+      ll_fSlv(377)[code_generator.inc]: Macro called from
+       fSlv8(59)[SmplMath.inc]: Macro called from
+        rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : lo
+ @IsRealType(27)[misc.inc]: Macro called from
+  FSLV_X86_FPU_PREPARE_ARG(41)[x86_32_64_fpu.inc]: Macro called from
+   FSBE_FNC(2)[backends.inc]: Macro called from
+    fslv_load_rarg(14)[code_generator.inc]: Macro called from
+     MacroLoop(190): iteration 2: Macro called from
+      ll_fSlv(377)[code_generator.inc]: Macro called from
+       fSlv8(59)[SmplMath.inc]: Macro called from
+        rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : lo
+ @IsIntegerType(21)[misc.inc]: Macro called from
+  MacroLoop(200): iteration 2: Macro called from
+   ll_fSlv(377)[code_generator.inc]: Macro called from
+    fSlv8(59)[SmplMath.inc]: Macro called from
+     rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : lo
+ @IsIntegerType(24)[misc.inc]: Macro called from
+  MacroLoop(200): iteration 2: Macro called from
+   ll_fSlv(377)[code_generator.inc]: Macro called from
+    fSlv8(59)[SmplMath.inc]: Macro called from
+     rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : lo
+ @IsIntegerType(27)[misc.inc]: Macro called from
+  MacroLoop(200): iteration 2: Macro called from
+   ll_fSlv(377)[code_generator.inc]: Macro called from
+    fSlv8(59)[SmplMath.inc]: Macro called from
+     rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : lo
+ @IsIntegerType(32)[misc.inc]: Macro called from
+  MacroLoop(200): iteration 2: Macro called from
+   ll_fSlv(377)[code_generator.inc]: Macro called from
+    fSlv8(59)[SmplMath.inc]: Macro called from
+     rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : lo
+ @IsRealType(18)[misc.inc]: Macro called from
+  MacroLoop(200): iteration 2: Macro called from
+   ll_fSlv(377)[code_generator.inc]: Macro called from
+    fSlv8(59)[SmplMath.inc]: Macro called from
+     rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : lo
+ @IsRealType(21)[misc.inc]: Macro called from
+  MacroLoop(200): iteration 2: Macro called from
+   ll_fSlv(377)[code_generator.inc]: Macro called from
+    fSlv8(59)[SmplMath.inc]: Macro called from
+     rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : lo
+ @IsRealType(24)[misc.inc]: Macro called from
+  MacroLoop(200): iteration 2: Macro called from
+   ll_fSlv(377)[code_generator.inc]: Macro called from
+    fSlv8(59)[SmplMath.inc]: Macro called from
+     rr2\explog\rr_calc_exp.asm(41): Main line code
+rr2\explog\rr_calc_exp.asm(41) : Error A2102: Symbol not defined : lo
+ @IsRealType(27)[misc.inc]: Macro called from
+  MacroLoop(200): iteration 2: Macro called from
+   ll_fSlv(377)[code_generator.inc]: Macro called from
+    fSlv8(59)[SmplMath.inc]: Macro called from
+     rr2\explog\rr_calc_exp.asm(41): Main line code
+FSBE_PROC -- FSLV_X86_FPU_REG0_OPRT_MEM xintpart.lo,+,0,0
+rr2\explog\rr_calc_exp.asm(41) : Error A2182: Instruction operand must have size
+ FSLV_X86_FPU_REG0_OPRT_MEM(23)[x86_32_64_fpu.inc]: Macro called from
+  FSBE_PROC(2)[backends.inc]: Macro called from
+   MacroLoop(200): iteration 2: Macro called from
+    ll_fSlv(377)[code_generator.inc]: Macro called from
+     fSlv8(59)[SmplMath.inc]: Macro called from
+      rr2\explog\rr_calc_exp.asm(41): Main line code
+FSBE_FNC -- FSLV_X86_FPU_ASSIGN_DEST xintpart,0,8,0,0,0,0,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%xintpart.hi>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%round>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%xintpart.lo>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%xint.hi>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG xintpart.hi,0
+rr2\explog\rr_calc_exp.asm(42) : Error A2102: Symbol not defined : hi
+ @IsIntegerType(21)[misc.inc]: Macro called from
+  FSLV_X86_FPU_LOAD_ARG(42)[x86_32_64_fpu.inc]: Macro called from
+   FSBE_PROC(2)[backends.inc]: Macro called from
+    MacroLoop(42): iteration 1: Macro called from
+     ll_fSlv(377)[code_generator.inc]: Macro called from
+      fSlv8(59)[SmplMath.inc]: Macro called from
+       rr2\explog\rr_calc_exp.asm(42): Main line code
+rr2\explog\rr_calc_exp.asm(42) : Error A2102: Symbol not defined : hi
+ @IsIntegerType(24)[misc.inc]: Macro called from
+  FSLV_X86_FPU_LOAD_ARG(42)[x86_32_64_fpu.inc]: Macro called from
+   FSBE_PROC(2)[backends.inc]: Macro called from
+    MacroLoop(42): iteration 1: Macro called from
+     ll_fSlv(377)[code_generator.inc]: Macro called from
+      fSlv8(59)[SmplMath.inc]: Macro called from
+       rr2\explog\rr_calc_exp.asm(42): Main line code
+rr2\explog\rr_calc_exp.asm(42) : Error A2102: Symbol not defined : hi
+ @IsIntegerType(27)[misc.inc]: Macro called from
+  FSLV_X86_FPU_LOAD_ARG(42)[x86_32_64_fpu.inc]: Macro called from
+   FSBE_PROC(2)[backends.inc]: Macro called from
+    MacroLoop(42): iteration 1: Macro called from
+     ll_fSlv(377)[code_generator.inc]: Macro called from
+      fSlv8(59)[SmplMath.inc]: Macro called from
+       rr2\explog\rr_calc_exp.asm(42): Main line code
+rr2\explog\rr_calc_exp.asm(42) : Error A2102: Symbol not defined : hi
+ @IsIntegerType(32)[misc.inc]: Macro called from
+  FSLV_X86_FPU_LOAD_ARG(42)[x86_32_64_fpu.inc]: Macro called from
+   FSBE_PROC(2)[backends.inc]: Macro called from
+    MacroLoop(42): iteration 1: Macro called from
+     ll_fSlv(377)[code_generator.inc]: Macro called from
+      fSlv8(59)[SmplMath.inc]: Macro called from
+       rr2\explog\rr_calc_exp.asm(42): Main line code
+rr2\explog\rr_calc_exp.asm(42) : Error A2182: Instruction operand must have size
+ FSLV_X86_FPU_LOAD_ARG(45)[x86_32_64_fpu.inc]: Macro called from
+  FSBE_PROC(2)[backends.inc]: Macro called from
+   MacroLoop(42): iteration 1: Macro called from
+    ll_fSlv(377)[code_generator.inc]: Macro called from
+     fSlv8(59)[SmplMath.inc]: Macro called from
+      rr2\explog\rr_calc_exp.asm(42): Main line code
+FSBE_FNC -- FSLV_X86_FPU_FNC_DSCPTR round,0,1
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 8
+rr2\explog\rr_calc_exp.asm(46) : Error A2065: Constant expected
+rr2\explog\rr_calc_exp.asm(50) : Error A2209: Syntax error: dv
+rr2\explog\rr_calc_exp.asm(51) : Error A2150: Missing operator in expression
+rr2\explog\rr_calc_exp.asm(52) : Error A2102: Symbol not defined : rm
+rr2\explog\rr_calc_exp.asm(92) : Error A2080: Block nesting error: if-else
+rr2\explog\rr_calc_exp.asm(92) : Error A2099: END directive required at end of file
+rr2\explog\rr_calc_exp.asm: 92 lines, 1 passes, 31 ms, 0 warnings, 33 errors
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%/>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%y>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%trunc>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%dv>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 3
+a stack 16 
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG y,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG y>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM y,/,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_FNC_DSCPTR trunc,0,1
+FSBE_FNC -- FSLV_X86_FPU_RR_FNC_DSCPTR trunc,16
+FSBE_FNC -- FSLV_X86_FPU_RR_FNC_DSCPTR trunc,1024
+FSBE_FNC -- FSLV_X86_FPU_RR_FNC_DSCPTR trunc,2
+FSBE_FNC -- FSLV_X86_FPU_RR_FNC_DSCPTR trunc,4
+FSBE_PROC -- FSLV_X86_FPU_RR_CALL_FNC trunc
+<8FSLV_X86_FPU_RR_CALL_FNC>
+FSBE_FNC -- FSLV_X86_FPU_RR_ASSIGN_DEST dv,0,16,0,0,0,0,
+<6FSLV_X86_FPU_RR_ASSIGN_DEST>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%dv>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%y>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%->
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%rm>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 3
+a stack 16 
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG dv,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG y,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG y>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM y,*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P -
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_FNC -- FSLV_X86_FPU_RR_ASSIGN_DEST rm,0,16,0,0,0,0,
+<6FSLV_X86_FPU_RR_ASSIGN_DEST>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 2
+rr2\explog\rr_divrem.asm: 43 lines, 2 passes, 16 ms, 0 warnings, 0 errors
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 6
+comparacion --  <tp2___fEQ___fpu_const_r8_ZERO>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,-1
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 14
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+rr2\explog\rr_exp.asm: WARNING: code not thread save: line 47
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_CONST fpu_const_r8_ZERO
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG fpu_const_r8_ZERO,0
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_CONST tp2
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG tp2,0
+FSBE_PROC -- FSLV_X86_FPU_CMP cmp,e,,fcmp_bool_byte_1,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+rr2\explog\rr_exp.asm(66) : Error A2142: Unmatched block nesting: rr_exp
+rr2\explog\rr_exp.asm(68) : Error A2080: Block nesting error: SmplMath
+rr2\explog\rr_exp.asm: 69 lines, 1 passes, 15 ms, 0 warnings, 2 errors
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x2>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 3
+a stack 16 
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG x,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG x>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM x,*,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_ASSIGN_DEST x2,0,16,0,0,0,0,
+<6FSLV_X86_FPU_RR_ASSIGN_DEST>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x2>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x3>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 3
+a stack 16 
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG x2,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG x2>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM x2,*,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_ASSIGN_DEST x3,0,16,0,0,0,0,
+<6FSLV_X86_FPU_RR_ASSIGN_DEST>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x2>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x2>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x4>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 3
+a stack 16 
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x2,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG x2,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG x2>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM x2,*,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_ASSIGN_DEST x4,0,16,0,0,0,0,
+<6FSLV_X86_FPU_RR_ASSIGN_DEST>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x2>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x3>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x5>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 3
+a stack 16 
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x2,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG x3,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG x3>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM x3,*,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_ASSIGN_DEST x5,0,16,0,0,0,0,
+<6FSLV_X86_FPU_RR_ASSIGN_DEST>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x5>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x5>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x10>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 3
+a stack 16 
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x5,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG x5,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG x5>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM x5,*,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_ASSIGN_DEST x10,0,16,0,0,0,0,
+<6FSLV_X86_FPU_RR_ASSIGN_DEST>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x5>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x10>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x15>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 3
+a stack 16 
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x5,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG x10,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG x10>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM x10,*,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_ASSIGN_DEST x15,0,16,0,0,0,0,
+<6FSLV_X86_FPU_RR_ASSIGN_DEST>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x10>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x10>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x20>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 3
+a stack 16 
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x10,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG x10,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG x10>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM x10,*,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_ASSIGN_DEST x20,0,16,0,0,0,0,
+<6FSLV_X86_FPU_RR_ASSIGN_DEST>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x10>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x15>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x25>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 3
+a stack 16 
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x10,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG x15,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG x15>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM x15,*,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_ASSIGN_DEST x25,0,16,0,0,0,0,
+<6FSLV_X86_FPU_RR_ASSIGN_DEST>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[2*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x2>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[3*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x3>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[4*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x4>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%z>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 3
+a stack 16 
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG inv_fact[2*16],0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG x2,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG x2>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM x2,*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG inv_fact[3*16],0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG x3,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG x3>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM x3,*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG inv_fact[4*16],0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG x4,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG x4>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM x4,*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_FNC -- FSLV_X86_FPU_RR_ASSIGN_DEST z,0,16,0,0,0,0,
+<6FSLV_X86_FPU_RR_ASSIGN_DEST>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[5*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[6*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x2>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[7*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x3>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[8*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x4>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[9*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x5>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%z2>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 3
+a stack 16 
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG inv_fact[5*16],0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[6*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[6*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[6*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x2,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[7*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[7*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[7*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x3,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[8*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[8*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[8*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x4,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[9*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[9*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[9*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG x5,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG x5>	
+FSBE_PROC -- FSLV_X86_FPU_RR_MEM_OPRT_REG0 x5,*,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_ASSIGN_DEST z2,0,16,0,0,0,0,
+<6FSLV_X86_FPU_RR_ASSIGN_DEST>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[10*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[11*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x2>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[12*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x3>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[13*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x4>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[14*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x10>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%z3>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 3
+a stack 16 
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG inv_fact[10*16],0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[11*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[11*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[11*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x2,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[12*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[12*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[12*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x3,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[13*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[13*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[13*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x4,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[14*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[14*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[14*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG x10,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG x10>	
+FSBE_PROC -- FSLV_X86_FPU_RR_MEM_OPRT_REG0 x10,*,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_ASSIGN_DEST z3,0,16,0,0,0,0,
+<6FSLV_X86_FPU_RR_ASSIGN_DEST>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[15*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[16*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x2>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[17*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x3>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[18*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x4>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[19*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x15>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%z4>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 3
+a stack 16 
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG inv_fact[15*16],0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[16*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[16*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[16*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x2,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[17*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[17*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[17*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x3,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[18*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[18*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[18*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x4,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[19*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[19*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[19*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG x15,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG x15>	
+FSBE_PROC -- FSLV_X86_FPU_RR_MEM_OPRT_REG0 x15,*,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_ASSIGN_DEST z4,0,16,0,0,0,0,
+<6FSLV_X86_FPU_RR_ASSIGN_DEST>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[20*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[21*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x2>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[22*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x3>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[23*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x4>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[24*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x20>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%z5>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 3
+a stack 16 
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG inv_fact[20*16],0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[21*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[21*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[21*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x2,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[22*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[22*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[22*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x3,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[23*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[23*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[23*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x4,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[24*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[24*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[24*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG x20,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG x20>	
+FSBE_PROC -- FSLV_X86_FPU_RR_MEM_OPRT_REG0 x20,*,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_ASSIGN_DEST z5,0,16,0,0,0,0,
+<6FSLV_X86_FPU_RR_ASSIGN_DEST>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[25*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[26*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x2>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%inv_fact[27*16]>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%x25>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%z6>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 3
+a stack 16 
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG inv_fact[25*16],0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[26*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[26*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[26*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG x2,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[27*16],0
+<2FSLV_X86_FPU_RR_PREPARE_ARG inv_fact[27*16]>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM inv_fact[27*16],*,0,16
+FSBE_PROC -- FSLV_X86_FPU_RR_REG1_OPRT_REG0_P +
+FSLV_X86_FPU_RR_REG1_OPRT_REG0_P
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG x25,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG x25>	
+FSBE_PROC -- FSLV_X86_FPU_RR_MEM_OPRT_REG0 x25,*,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_ASSIGN_DEST z6,0,16,0,0,0,0,
+<6FSLV_X86_FPU_RR_ASSIGN_DEST>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%z6>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%z5>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%3>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%3>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%z4>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%2>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%2>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%z3>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%1>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%1>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%z2>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%z>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%pdd_const_rr_ONE>
+FSBE_FNC -- FSLV_X86_FPU_RR_IS_TKN_REG <%res>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 3
+a stack 16 
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_RR_LOAD_ARG z6,0
+<9FSLV_X86_FPU_RR_LOAD_ARG>
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG z5,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG z5>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM z5,+,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG z4,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG z4>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM z4,+,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG z3,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG z3>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM z3,+,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG z2,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG z2>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM z2,+,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG z,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG z>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM z,+,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_PREPARE_ARG pdd_const_rr_ONE,0
+<2FSLV_X86_FPU_RR_PREPARE_ARG pdd_const_rr_ONE>	
+FSBE_PROC -- FSLV_X86_FPU_RR_REG0_OPRT_MEM pdd_const_rr_ONE,+,0,16
+FSBE_FNC -- FSLV_X86_FPU_RR_ASSIGN_DEST res,0,16,0,0,0,0,
+<6FSLV_X86_FPU_RR_ASSIGN_DEST>
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 2
+rr2\explog\rr_exp_taylor.asm: 53 lines, 2 passes, 125 ms, 0 warnings, 0 errors
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%fpu_const_r8_ONE>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%^>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%sign>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%p>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%/>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%const2pow52>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%1>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%1>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%fpu_const_r8_ONE>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%/>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%fpu_const_r8_DOS>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%_this.hi>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG fpu_const_r8_ONE,4096
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG sign,0
+FSBE_PROC -- FSLV_X86_FPU_REG1_OPRT_REG0_P ^
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG p,0
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG const2pow52,0
+FSBE_PROC -- FSLV_X86_FPU_REG1_OPRT_REG0_P /
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG fpu_const_r8_ONE,0
+FSBE_PROC -- FSLV_X86_FPU_REG0_OPRT_MEM fpu_const_r8_ONE,+,0,8
+FSBE_PROC -- FSLV_X86_FPU_REG1_OPRT_REG0_P *
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG fpu_const_r8_DOS,0
+FSBE_PROC -- FSLV_X86_FPU_REG0_OPRT_MEM fpu_const_r8_DOS,/,0,8
+FSBE_FNC -- FSLV_X86_FPU_ASSIGN_DEST _this.hi,0,8,0,0,0,0,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+rr2\explog\rr_frexp.asm: 53 lines, 2 passes, 32 ms, 0 warnings, 0 errors
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%_this.hi, log>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%_this.hi>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+FSBE_FNC -- FSLV_X86_FPU_FNC_DSCPTR log,0,1
+FSBE_FNC -- FSLV_X86_FPU_FNC_DSCPTR log,16
+FSBE_FNC -- FSLV_X86_FPU_FNC_DSCPTR log,1024
+FSBE_FNC -- FSLV_X86_FPU_FNC_DSCPTR log,2
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG _this.hi,0
+FSBE_FNC -- FSLV_X86_FPU_FNC_DSCPTR log,4
+FSBE_PROC -- FSLV_X86_FPU_CALL_FNC log
+FSBE_FNC -- FSLV_X86_FPU_ASSIGN_DEST _this.hi,0,8,0,0,0,0,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%_this.lo>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+<10fslv_on_const>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_CONST 0
+FSBE_PROC -- FSLV_X86_FPU_LOAD_CONST 0,zero
+FSBE_FNC -- FSLV_X86_FPU_ASSIGN_DEST _this.lo,0,8,0,0,0,0,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+rr2\explog\rr_log.asm: 53 lines, 2 passes, 15 ms, 0 warnings, 0 errors
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 6
+rr2\explog\rr_log10.asm: 39 lines, 2 passes, 16 ms, 0 warnings, 0 errors
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 6
+rr2\explog\rr_log2.asm: 38 lines, 2 passes, 16 ms, 0 warnings, 0 errors
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 6
+rr2\explog\rr_modf.asm: 43 lines, 2 passes, 16 ms, 0 warnings, 0 errors
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 16
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%sqword ptr a.lo>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%->
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%fpu_const_r8_ONE>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%real8 ptr a.lo>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG sqword ptr a.lo,0
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG fpu_const_r8_ONE,0
+FSBE_PROC -- FSLV_X86_FPU_REG0_OPRT_MEM fpu_const_r8_ONE,-,0,8
+FSBE_FNC -- FSLV_X86_FPU_ASSIGN_DEST real8 ptr a.lo,0,8,0,0,0,0,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%sqword ptr b.lo>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%->
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%fpu_const_r8_ONE>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%real8 ptr b.lo>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG sqword ptr b.lo,0
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG fpu_const_r8_ONE,0
+FSBE_PROC -- FSLV_X86_FPU_REG0_OPRT_MEM fpu_const_r8_ONE,-,0,8
+FSBE_FNC -- FSLV_X86_FPU_ASSIGN_DEST real8 ptr b.lo,0,8,0,0,0,0,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%fpu_const_r8_DOS>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%^>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%a.lo>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%a.hi>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%_this.hi>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG fpu_const_r8_DOS,0
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG a.lo,0
+FSBE_PROC -- FSLV_X86_FPU_REG0_OPRT_MEM a.lo,^,0,8
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG a.hi,0
+FSBE_PROC -- FSLV_X86_FPU_MEM_OPRT_REG0 a.hi,*,0,8
+FSBE_FNC -- FSLV_X86_FPU_ASSIGN_DEST _this.hi,0,8,0,0,0,0,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%fpu_const_r8_DOS>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%^>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%b.lo>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%b.hi>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%_this.lo>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG fpu_const_r8_DOS,0
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG b.lo,0
+FSBE_PROC -- FSLV_X86_FPU_REG0_OPRT_MEM b.lo,^,0,8
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG b.hi,0
+FSBE_PROC -- FSLV_X86_FPU_MEM_OPRT_REG0 b.hi,*,0,8
+FSBE_FNC -- FSLV_X86_FPU_ASSIGN_DEST _this.lo,0,8,0,0,0,0,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+rr2\explog\rr_mul_by_half.asm: 40 lines, 2 passes, 16 ms, 0 warnings, 0 errors
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%sqword ptr a.lo>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%fpu_const_r8_ONE>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%a.lo>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG sqword ptr a.lo,0
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG fpu_const_r8_ONE,0
+FSBE_PROC -- FSLV_X86_FPU_REG0_OPRT_MEM fpu_const_r8_ONE,+,0,8
+FSBE_FNC -- FSLV_X86_FPU_ASSIGN_DEST a.lo,0,8,0,0,0,0,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%sqword ptr b.lo>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%fpu_const_r8_ONE>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%b.lo>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG sqword ptr b.lo,0
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG fpu_const_r8_ONE,0
+FSBE_PROC -- FSLV_X86_FPU_REG0_OPRT_MEM fpu_const_r8_ONE,+,0,8
+FSBE_FNC -- FSLV_X86_FPU_ASSIGN_DEST b.lo,0,8,0,0,0,0,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%fpu_const_r8_DOS>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%^>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%a.lo>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%a.hi>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%_this.hi>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG fpu_const_r8_DOS,0
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG a.lo,0
+FSBE_PROC -- FSLV_X86_FPU_REG0_OPRT_MEM a.lo,^,0,8
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG a.hi,0
+FSBE_PROC -- FSLV_X86_FPU_MEM_OPRT_REG0 a.hi,*,0,8
+FSBE_FNC -- FSLV_X86_FPU_ASSIGN_DEST _this.hi,0,8,0,0,0,0,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%fpu_const_r8_DOS>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%^>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%b.lo>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%push>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%b.hi>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%*>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%pop>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%_this.lo>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG fpu_const_r8_DOS,0
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG b.lo,0
+FSBE_PROC -- FSLV_X86_FPU_REG0_OPRT_MEM b.lo,^,0,8
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG b.hi,0
+FSBE_PROC -- FSLV_X86_FPU_MEM_OPRT_REG0 b.hi,*,0,8
+FSBE_FNC -- FSLV_X86_FPU_ASSIGN_DEST _this.lo,0,8,0,0,0,0,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+rr2\explog\rr_mul_by_two.asm: 41 lines, 2 passes, 32 ms, 0 warnings, 0 errors
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_RR_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_SSE2_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 13
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 6
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%a>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%b>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%x.hi>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG a,0
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG b,0
+FSBE_PROC -- FSLV_X86_FPU_REG0_OPRT_MEM b,+,0,8
+FSBE_FNC -- FSLV_X86_FPU_ASSIGN_DEST x.hi,0,8,0,0,0,0,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%x.hi>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%->
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%b>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%a1>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG x.hi,0
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG b,0
+FSBE_PROC -- FSLV_X86_FPU_REG0_OPRT_MEM b,-,0,8
+FSBE_FNC -- FSLV_X86_FPU_ASSIGN_DEST a1,0,8,0,0,0,0,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%x.hi>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%->
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%a1>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%b1>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG x.hi,0
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG a1,0
+FSBE_PROC -- FSLV_X86_FPU_REG0_OPRT_MEM a1,-,0,8
+FSBE_FNC -- FSLV_X86_FPU_ASSIGN_DEST b1,0,8,0,0,0,0,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 1,020002,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 10
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 12
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 17
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%a>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%->
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%a1>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%0>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%b>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%->
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%b1>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%1>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%+>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%1>
+FSBE_FNC -- FSLV_X86_FPU_IS_TKN_REG <%x.lo>
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 3
+a stack 8 
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 5,0
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,stck
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 15
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG a,0
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG a1,0
+FSBE_PROC -- FSLV_X86_FPU_REG0_OPRT_MEM a1,-,0,8
+FSBE_PROC -- FSLV_X86_FPU_LOAD_ARG b,0
+FSBE_FNC -- FSLV_X86_FPU_PREPARE_ARG b1,0
+FSBE_PROC -- FSLV_X86_FPU_REG0_OPRT_MEM b1,-,0,8
+FSBE_PROC -- FSLV_X86_FPU_REG1_OPRT_REG0_P +
+FSBE_FNC -- FSLV_X86_FPU_ASSIGN_DEST x.lo,0,8,0,0,0,0,
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,pop
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 4,free
+FSBE_FNC -- FSLV_X86_FPU_ENTITY 2
+rr2\explog\rr_two_sum.asm: 33 lines, 2 passes, 31 ms, 0 warnings, 0 errors
+Presione una tecla para continuar . . . 

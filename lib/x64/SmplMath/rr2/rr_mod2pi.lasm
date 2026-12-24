@@ -1,0 +1,63 @@
+
+;/************************************************************
+; * This file is an extension of the SmplMath macros-system. *
+; *                                                          *
+; *            Copyright by HSE, 2020-2023                   *
+; *                                                          *
+; *          https://github.com/ASMHSE/SmplMath/             *
+; *                                                          *
+; *    Further Copyright and Legal statements are located    *
+; *    in the documentation (Documentation.pdf).             *
+; *                                                          *
+; ************************************************************/
+
+include SmplMathLib.inc
+include ..\..\..\..\math.inc
+fSlvSelectBackEnd FPU
+
+SmplMath SEGMENT PUBLIC 'CODE'
+
+mod2pi proc
+	local x : rr, y : rr
+	local s : qword
+	pop_rr x 
+	s = signbit(x)
+	mov s, rax
+	.if rax == 1
+		push_rr pdd_const_rr_MINUS
+	.else
+		push_rr pdd_const_rr_ONE
+	.endif		
+	c = s ? -1 : 1    
+	y = c * x
+	call_rr x, multiply	
+	@if y rrLT pdd_const_rr_2pi
+		@if s gt 0
+			push_rr pdd_const_rr_2pi
+			push_rr y
+			call rr_subtract
+			ret	
+		@else 
+    	 	ret_rr y
+    	@endif
+	@endif 	
+	y < pi4o1(DoubleFloat{T}) && return mod2pi(x - c*pi2o1(DoubleFloat{T}))	
+	himdlo = mul323(inv_pi_2o1_t64, HILO(y))	
+	hi, md, lo = three_sum([modf(x)[1] 
+	for x in himdlo]...,)	
+	if hi >= 1.0	    
+	hi = hi - 1.0	    
+	hi, md, lo = three_sum(hi, md, lo)	
+	end	
+	himdlo = mul333(pi_2o1_t64, (hi, md, lo))	
+	if signbit(himdlo[1])	    
+	himdlo = add333(pi_2o1_t64, himdlo)	
+	end	
+	if s	    
+	himdlo = sub333(pi_2o1_t64, himdlo)	
+	end	
+	return DoubleFloat{T}(himdlo[1],himdlo[2])
+mod2pi endp	
+
+SmplMath ENDS
+end
