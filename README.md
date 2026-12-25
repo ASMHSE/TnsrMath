@@ -25,13 +25,13 @@ Framework : ObjAsm C.2  - masters : [Main Developer](https://github.com/ObjAsm/O
 
 - Because is bigger can take a little more time to assemble.
 
-- It's developed to work, and it's not optimized like SmplMath 2 (at list not yet).
+- It's developed to work, and it's not optimized like SmplMath 2 (at least not yet).
 
 - Even if the library it's not significative, still is 10 (ten) times bigger than in SmplMath 2.
 
 - Mostly Tensors are using some macro properties available in JWASM and UASM, not in ML. 
 
-- Most of development is being made with UASM, examples with ObjAsm-C (2 or 3) and Real8 numbers.
+- Most of development is being carried out with UASM; examples with ObjAsm-C (2 or 3) and Real8 numbers.
 
 
  
