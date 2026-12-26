@@ -13,10 +13,12 @@ and Tensor Algebra and Neural Networks by HSE.
 
 ## Most tested tools and frameworks:
 
-Assembler: UASM 2.58  [Main Developers](https://github.com/Terraspace/UASM/tree/v2.58) , [Long lines version](https://github.com/ASMHSE/UASM/tree/v2.58)
+Assembler: 
+- UASM 2.58  [Main Developers](https://github.com/Terraspace/UASM/tree/v2.58) , [Long lines version](https://github.com/ASMHSE/UASM/tree/v2.58)
 
-Framework : ObjAsm C.2  - masters : [Main Developer](https://github.com/ObjAsm/ObjAsm-C.2) , [Fork](https://github.com/ASMHSE/ObjAsm-C.2/tree/master)
-            ObjAsm C.3  - masters : [Main Developer](https://github.com/ObjAsm/ObjAsm-C.3) still testing this
+Framework : 
+- ObjAsm C.2  - masters : [Main Developer](https://github.com/ObjAsm/ObjAsm-C.2) , [Fork](https://github.com/ASMHSE/ObjAsm-C.2/tree/master)  
+- ObjAsm C.3  - masters : [Main Developer](https://github.com/ObjAsm/ObjAsm-C.3) still testing this
 
 
 ## Why this extension don't replace SmplMath 2?
